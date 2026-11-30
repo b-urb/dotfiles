@@ -7,7 +7,7 @@ import tempfile
 LIMIT = int(os.environ.get("HL_WRAPUP_TOKENS", "300000"))
 STEP = 25000
 MESSAGE = ("Context guard: {why}. Finish the current step, commit and push, then, if you hold a Vikunja task, "
-           "release it with --status handoff and a self-contained handoff note (homelab-work skill) and stop. "
+           "release it with --status handoff and a self-contained handoff note (task-work skill) and stop. "
            "Without a task, tell BU to continue in a fresh session.")
 
 
