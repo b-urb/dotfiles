@@ -2,7 +2,7 @@
   "env": {
     "KUBECONFIG": "/Users/burban/.kube/homelab-view.yaml",
     "GH_CONFIG_DIR": "/Users/burban/.config/homelab/agents/gh",
-    "BAO_CONFIG_PATH": "/Users/burban/code/homelab/.claude/bao.hcl",
+    "BAO_CONFIG_PATH": "/Users/burban/code/infrastructure/.claude/bao.hcl",
     "GIT_TERMINAL_PROMPT": "0",
     "GIT_CONFIG_COUNT": "3",
     "GIT_CONFIG_KEY_0": "url.https://github.com/b-urb/.insteadOf",
@@ -117,7 +117,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "f=/Users/burban/code/homelab/.claude/hooks/secret_guard.py; [ -f \"$f\" ] && exec python3 \"$f\"; exit 0",
+            "command": "f=/Users/burban/code/infrastructure/.claude/hooks/secret_guard.py; [ -f \"$f\" ] && exec python3 \"$f\"; exit 0",
             "timeout": 10
           }
         ]
