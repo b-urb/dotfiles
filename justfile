@@ -55,7 +55,7 @@ agents-sync:
     mkdir -p .apm agents
     ln -sfn dot_codex .codex
     if [ -L .agents ]; then rm .agents; fi; mkdir -p .agents
-    sed -e "s#@AGENT_CONFIG@#${AGENT_CONFIG:-$HOME/code/agent-config}#" -e "s#@HOMELAB@#${HOMELAB:-$HOME/code/infrastructure}#" -e "s#@DESIGN_SYSTEM@#${DESIGN_SYSTEM:-$HOME/code/design-system}#" apm/apm.yml.in > .apm/apm.yml
+    sed -e "s#@AGENT_CONFIG@#${AGENT_CONFIG:-$HOME/code/agent-config}#" -e "s#@INFRASTRUCTURE@#${INFRASTRUCTURE:-$HOME/code/infrastructure}#" -e "s#@DESIGN_SYSTEM@#${DESIGN_SYSTEM:-$HOME/code/design-system}#" apm/apm.yml.in > .apm/apm.yml
     apm --version 2>/dev/null | grep -q " 0.35.0$" || uv tool install --force apm-cli==0.35.0
     fixup() {
         set +e

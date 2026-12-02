@@ -60,7 +60,7 @@ dependencies:
     - @AGENT_CONFIG@/skills/agent-system
     - @AGENT_CONFIG@/skills/agentic-onboarding
     - @AGENT_CONFIG@/packages/context-guard
-    - @HOMELAB@/.claude/skills/agent-secrets
+    - @INFRASTRUCTURE@/.claude/skills/agent-secrets
     - @DESIGN_SYSTEM@/skills/homelab-ui
     - @DESIGN_SYSTEM@/skills/app-ui
   lsp:

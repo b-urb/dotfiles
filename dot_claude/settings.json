@@ -1,7 +1,7 @@
 {
   "env": {
-    "KUBECONFIG": "/Users/burban/.kube/homelab-view.yaml",
-    "GH_CONFIG_DIR": "/Users/burban/.config/homelab/agents/gh",
+    "KUBECONFIG": "/Users/burban/.kube/platform-view.yaml",
+    "GH_CONFIG_DIR": "/Users/burban/.config/platform/agents/gh",
     "BAO_CONFIG_PATH": "/Users/burban/code/infrastructure/.claude/bao.hcl",
     "GIT_TERMINAL_PROMPT": "0",
     "GIT_CONFIG_COUNT": "3",
@@ -24,6 +24,7 @@
     "deny": [
       "Read(~/.aws/**)",
       "Read(~/.config/gh/**)",
+      "Read(~/.config/platform/**)",
       "Read(~/.config/homelab/**)",
       "Read(~/.kube/config)",
       "Read(~/.ssh/**)",
@@ -159,28 +160,28 @@
         "~/.cache",
         "~/.ansible",
         "~/.kube/cache",
-        "~/.kube/homelab-*",
-        "~/.config/homelab/agents/claude*",
-        "~/.config/homelab/agents/gh",
+        "~/.kube/platform-*",
+        "~/.config/platform/agents/claude*",
+        "~/.config/platform/agents/gh",
         "/private/var/folders/71/25wyb3n13bl9nv4hwgkg3y3w0000gn/T"
       ],
       "denyRead": [
         "~/.kube",
         "~/.ssh",
-        "~/.config/homelab",
+        "~/.config/platform",
         "~/.config/gh",
         "~/.aws",
         "~/.vault-token",
         "~/Library/Containers/com.bitwarden.desktop"
       ],
       "allowRead": [
-        "~/.kube/homelab-*",
+        "~/.kube/platform-*",
         "~/.ssh/config",
         "~/.ssh/known_hosts",
         "~/.aws/config",
-        "~/.config/homelab/operator-inputs.env",
-        "~/.config/homelab/agents/claude*",
-        "~/.config/homelab/agents/gh"
+        "~/.config/platform/operator-inputs.env",
+        "~/.config/platform/agents/claude*",
+        "~/.config/platform/agents/gh"
       ]
     },
     "enableWeakerNetworkIsolation": true,
