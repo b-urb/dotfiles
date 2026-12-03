@@ -42,16 +42,10 @@ dependencies:
     - git: anthropics/claude-plugins-official
       path: external_plugins/playwright
       ref: ea10b213686c90bb1984b2016937310e05336cf3
-    - @AGENT_CONFIG@/skills/homelab
     - @AGENT_CONFIG@/skills/outline
     - @AGENT_CONFIG@/skills/vikunja
     - @AGENT_CONFIG@/skills/blender-projects
     - @AGENT_CONFIG@/skills/fusion-projects
-    - @AGENT_CONFIG@/skills/homelab-work
-    - @AGENT_CONFIG@/skills/homelab-triage
-    - @AGENT_CONFIG@/skills/homelab-docs
-    - @AGENT_CONFIG@/skills/homelab-unblock
-    - @AGENT_CONFIG@/skills/homelab-agent-system
     - @AGENT_CONFIG@/skills/platform-ops
     - @AGENT_CONFIG@/skills/task-work
     - @AGENT_CONFIG@/skills/backlog-triage
@@ -61,7 +55,6 @@ dependencies:
     - @AGENT_CONFIG@/skills/agentic-onboarding
     - @AGENT_CONFIG@/packages/context-guard
     - @INFRASTRUCTURE@/.claude/skills/agent-secrets
-    - @DESIGN_SYSTEM@/skills/homelab-ui
     - @DESIGN_SYSTEM@/skills/app-ui
   lsp:
     - name: clangd
