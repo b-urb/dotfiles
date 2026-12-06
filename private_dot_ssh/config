@@ -37,10 +37,10 @@ Host my-dev
     User bjorn
     IdentitiesOnly no
 
-# Homelab
+# Platform (home LAN)
 Host 192.168.178.*
     IdentitiesOnly yes
-    IdentityFile ~/.ssh/homelab.pub
+    IdentityFile ~/.ssh/platform.pub
     StrictHostKeyChecking accept-new
 
 # Catch-all

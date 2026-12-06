@@ -11,9 +11,9 @@
     "GIT_CONFIG_VALUE_1": "",
     "GIT_CONFIG_KEY_2": "credential.https://github.com.helper",
     "GIT_CONFIG_VALUE_2": "!f() { test \"$1\" = get && test -n \"${GH_TOKEN:-}\" && printf 'username=x-access-token\\npassword=%s\\n' \"$GH_TOKEN\"; }; f",
-    "SSL_CERT_FILE": "/Users/burban/.local/share/homelab/ca-bundle.pem",
-    "CURL_CA_BUNDLE": "/Users/burban/.local/share/homelab/ca-bundle.pem",
-    "REQUESTS_CA_BUNDLE": "/Users/burban/.local/share/homelab/ca-bundle.pem"
+    "SSL_CERT_FILE": "/Users/burban/.local/share/platform/ca-bundle.pem",
+    "CURL_CA_BUNDLE": "/Users/burban/.local/share/platform/ca-bundle.pem",
+    "REQUESTS_CA_BUNDLE": "/Users/burban/.local/share/platform/ca-bundle.pem"
   },
   "attribution": {
     "commit": "",
@@ -25,7 +25,6 @@
       "Read(~/.aws/**)",
       "Read(~/.config/gh/**)",
       "Read(~/.config/platform/**)",
-      "Read(~/.config/homelab/**)",
       "Read(~/.kube/config)",
       "Read(~/.ssh/**)",
       "Read(~/.vault-token)",

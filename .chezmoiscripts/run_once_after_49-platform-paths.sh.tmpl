@@ -1,0 +1,17 @@
+{{- if eq .chezmoi.os "darwin" -}}
+#!/bin/bash
+set -euo pipefail
+move() {
+    if [[ -e $1 && ! -L $1 && ! -e $2 ]]; then mv "$1" "$2"; fi
+    if [[ -e $2 && ! -e $1 && ! -L $1 ]]; then ln -s "$2" "$1"; fi
+}
+move "$HOME/.ssh/homelab" "$HOME/.ssh/platform"
+move "$HOME/.ssh/homelab.pub" "$HOME/.ssh/platform.pub"
+rm -f "$HOME"/.ssh/homelab-{reader,operator}-cert.pub
+move "$HOME/.cache/homelab" "$HOME/.cache/platform"
+if [[ -d $HOME/.local/share/homelab && ! -L $HOME/.local/share/homelab && -f $HOME/.local/share/platform/ca-bundle.pem ]]; then
+    rm -f "$HOME/.local/share/homelab/ca-bundle.pem" "$HOME/.local/share/homelab/ca-bundle.pem.tmp"
+    rmdir "$HOME/.local/share/homelab" 2>/dev/null || true
+fi
+move "$HOME/.local/share/homelab" "$HOME/.local/share/platform"
+{{ end -}}
