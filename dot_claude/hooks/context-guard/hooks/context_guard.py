@@ -26,6 +26,8 @@ def used_tokens(path):
             continue
         usage = (d.get("message") or {}).get("usage") if isinstance(d.get("message"), dict) else None
         if usage:
+            usage = next((i for i in reversed(usage.get("iterations") or [])
+                          if isinstance(i, dict) and i.get("type") == "message"), usage)
             return (usage.get("input_tokens", 0) + usage.get("cache_read_input_tokens", 0)
                     + usage.get("cache_creation_input_tokens", 0)), 0
         info = (d.get("payload") or {}).get("info") if isinstance(d.get("payload"), dict) else None
