@@ -21,7 +21,13 @@ claude = [{"message": {"usage": {"input_tokens": 10, "cache_read_input_tokens": 
 codex = [{"type": "event_msg", "payload": {"type": "token_count", "info": {
     "last_token_usage": {"input_tokens": 210000}, "model_context_window": 200000}}}]
 
+advisor = [{"message": {"usage": {"input_tokens": 3, "cache_read_input_tokens": 346130, "iterations": [
+    {"type": "message", "input_tokens": 1, "cache_read_input_tokens": 169729},
+    {"type": "advisor_message", "input_tokens": 169002},
+    {"type": "message", "input_tokens": 2, "cache_read_input_tokens": 176401}]}}}]
+
 assert run(claude, 300000) is None
+assert "176,403 tokens" in run(advisor, 100000)
 assert "205,010 tokens" in run(claude, 200000)
 assert "threshold 170,000" in run(codex, 300000)
 sid = uuid.uuid4().hex
