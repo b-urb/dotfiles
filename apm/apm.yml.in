@@ -51,6 +51,7 @@ dependencies:
     - @AGENT_CONFIG@/skills/backlog-triage
     - @AGENT_CONFIG@/skills/docs-refresh
     - @AGENT_CONFIG@/skills/unblock-bu
+    - @AGENT_CONFIG@/skills/ui-review
     - @AGENT_CONFIG@/skills/agent-system
     - @AGENT_CONFIG@/skills/agentic-onboarding
     - @AGENT_CONFIG@/packages/context-guard
