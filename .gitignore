@@ -71,6 +71,8 @@ ubuntu/keyring.deb
 /agents/skills/docs-refresh/
 /dot_claude/skills/unblock-bu/
 /agents/skills/unblock-bu/
+/dot_claude/skills/ui-review/
+/agents/skills/ui-review/
 /dot_claude/skills/agent-system/
 /agents/skills/agent-system/
 /dot_claude/skills/app-ui/
